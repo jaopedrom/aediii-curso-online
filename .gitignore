@@ -1,0 +1,33 @@
+# Dependencias / ambientes virtuais
+node_modules/
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Build
+build/
+dist/
+out/
+target/
+bin/
+obj/
+cmake-build-*/
+.next/
+*.class
+*.o
+*.exe
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+nbproject/private/
+
+# Sistema / env
+.DS_Store
+Thumbs.db
+.env
+*.log
